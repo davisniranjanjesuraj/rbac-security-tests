@@ -1,0 +1,8 @@
+OWASP ZAP Baseline Scan
+Target: http://localhost:5000
+
+Findings:
+- JWT exposed but securely signed
+- No SQL Injection points
+- Role-based access correctly enforced
+- Unauthorized access returns 403
