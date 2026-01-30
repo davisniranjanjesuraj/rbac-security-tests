@@ -1,4 +1,4 @@
-# 🔐 Role-Based Access Control (RBAC) Security Testing Framework
+# Role-Based Access Control (RBAC) Security Testing Framework
 
 ##  Project Overview
 This project validates **Role-Based Access Control (RBAC)** enforcement for a banking-style backend system.  
